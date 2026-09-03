@@ -34,6 +34,7 @@
 - CSS
 - SQL
 - C Language
+- Python
 
 ---
 
