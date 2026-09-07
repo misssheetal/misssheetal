@@ -4,7 +4,7 @@
 
 ### 📊 Aspiring Data Scientist
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3500&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Aspiring+Data+Scientist;BCA+Student+%7C+Bareilly+College;Learning+Every+Day" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3500&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Aspiring+Data+Scientist;BCA+Student+%7C+Bareilly+College;Python+%7C+Java+%7C+Data+Science;Learning+Every+Day" />
 
 </div>
 
@@ -16,36 +16,64 @@
 
 📊 Aspiring **Data Scientist**
 
-💡 Interested in Data Science, AI and Analytics.
+🐍 Currently learning **Python, Java & Data Science**
 
-🌱 Currently learning programming and building my skills step by step.
+🤖 Interested in **Artificial Intelligence, Machine Learning & Data Analytics**
 
-🎯 My goal is to become a skilled Data Scientist and work on real-world projects.
+💡 Interested in programming, problem-solving and building practical projects.
+
+🎯 My goal is to become a skilled **Data Scientist** and solve real-world problems using data.
 
 ---
 
-## 🛠️ Skills
+## 🛠️ Skills & Technologies
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,c,mysql" />
-</p>
 
-- HTML
-- CSS
-- SQL
-- C Language
-- Python
-
----
+<img src="https://skillicons.dev/icons?i=python,java,c,mysql,html,css" />
 
 </p>
 
+* 🐍 Python
+* ☕ Java
+* 💻 C Language
+* 🗄️ MySQL / SQL
+* 🌐 HTML & CSS
+
 ---
+
+## 📚 Currently Learning
+
+```text
+🐍 Python
+☕ Java
+```
+---
+
+## 🏆 Achievements & Hackathons
+
+### 🚀 2026
+
+* 🏆 **Hyperspace Innovation Hackathon 2026** — **Finalist**
+* 🛰️ **Bharatiya Antariksh Hackathon 2026** — Participant
+* ⚡ **HackSynergy 2026** — Participant
+
+### 🚀 2025
+
+* 🏆 **Smart India Hackathon (SIH) 2025** — Participant
+
+> 🚀 Participating in hackathons has strengthened my skills in innovation, teamwork, problem-solving and real-world project development.
+
+---
+
+
 
 ## 🔥 GitHub Streak
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight"/>
+
+<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight" />
+
 </p>
 
 ---
@@ -63,15 +91,19 @@
 </a>
 
 </p>
+
 ---
 
 ## 💬 Quote
 
 > *"Learning never stops. Every line of code brings me closer to my goals."*
 
+---
 
 <div align="center">
 
 ### ⭐ Thanks for Visiting My Profile!
+
+**Keep Learning • Keep Building • Keep Growing 🚀**
 
 </div>
