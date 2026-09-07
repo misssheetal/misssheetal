@@ -4,7 +4,7 @@
 
 ### 📊 Aspiring Data Scientist
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3500&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Aspiring+Data+Scientist;BCA+Student+%7C+Bareilly+College;Python+%7C+Java+%7C+Data+Science;Learning+Every+Day" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3500&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Aspiring+Data+Scientist;BCA+Student+%7C+Bareilly+College;Learning+Every+Day" />
 
 </div>
 
@@ -89,6 +89,7 @@
 <a href="https://linkedin.com/in/sheetal-prajapati-70946b367">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+<a href="https://github.com/misssheetal"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/> </a>
 
 </p>
 
